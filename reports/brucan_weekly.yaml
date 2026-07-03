@@ -1,0 +1,24 @@
+name: "Brucan Weekly KPI Report"
+
+accounts:
+  - name: "Brucan"
+    region: uk-1
+    account_id: brucan-uk
+    projects:
+      - PROJECT-178c74a5
+
+period_days: 7
+
+recipients:
+  - steven@poly-ai.com
+
+# Metric names matching this customer's agent implementation
+metric_names:
+  successful_booking: SUCCESSFUL_BOOKING
+  successful_booking_covers: SUCCESSFUL_BOOKING_COVERS
+  successful_amend: SUCCESSFUL_AMEND
+  successful_cancel: SUCCESSFUL_CANCEL
+  ooh: OOH
+
+revenue_per_cover: 40.0
+# currency_symbol auto-resolves from region: uk-1 → £, us-1 → $, euw-1 → €
